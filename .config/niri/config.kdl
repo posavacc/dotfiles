@@ -130,6 +130,7 @@ hotkey-overlay {
     skip-at-startup
 }
 
+// screenshot-path "/home/breno/screenshot.png"
 screenshot-path null
 
 animations {
@@ -225,7 +226,7 @@ window-rule {
     match app-id="ghostty"
 
     background-effect {
-        blur true
+        blur false
         xray false
     }
 }
@@ -241,6 +242,12 @@ window-rule {
 
 window-rule {
     match app-id="^Godot$"
+
+    open-maximized true
+}
+
+window-rule {
+    match app-id="^com-nuvio-app-MainKt$" title="^Nuvio$"
 
     open-maximized true
 }
