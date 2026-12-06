@@ -1,14 +1,14 @@
 {
 	"layer": "top",
-	"position": "bottom",
-	// "margin": "6 6 0 6",
+	"position": "top",
+	// "margin": "8 8 0 8",
 	"margin": "0 0 0 0",
-	"height": 24,
+	"height": 1,
 	"modules-left": [
-		"niri/workspaces",
-		"niri/window"
+		"hyprland/workspaces"
 	],
 	"modules-center": [
+		"custom/windows"
 	],
 	"modules-right": [
 		"tray",
@@ -58,23 +58,27 @@
 		"max-length": 10
 	},
 
-	"niri/submap": {
+	"hyprland/submap": {
 		"format": "submap: {}",
 		"always-on": true,
 		"default-submap": "default"
 	},
 
-	"ext/workspaces": {
-		"format": "{name}",
-		"on-click": "activate",
-		"on-click-right": "deactivate",
-		"sort-by-id": true
-	},
-
-	"niri/window": {
+	"hyprland/window": {
 		"format": " > {}",
 		"rewrite": {
-			"(.*) — Mozilla Firefox": "$1"
+			"(.*) — Mozilla Firefox": "$1",
+			" > ": ""
 		}
+	},
+
+	"wlr/taskbar": {
+		"format": "{name} "
+	},
+
+	"custom/windows": {
+		"exec": "~/.config/waybar/windows.sh",
+		"return-type": "json",
+		"format": "{}"
 	}
 }
