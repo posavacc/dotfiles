@@ -30,7 +30,6 @@ hl.window_rule({
 --     border_size = 0,
 -- })
 
-
 hl.window_rule({
     -- Fix some dragging issues with XWayland
     name  = "fix-xwayland-drags",
@@ -47,43 +46,35 @@ hl.window_rule({
 })
 
 hl.window_rule({
-    name = "1.0 steam",
-    match = {
-        class = "^steam$",
-        title = "^Steam$",
-    },
-
-    scrolling_width = 1.0
+    name = "maximize-apps",
+    match = { class = "^(Godot|heroic|vesktop|firefox|Spotify|gimp)$" },
+    scrolling_width = 1.0,
 })
 
 hl.window_rule({
-    name = "1.0 spotify",
-    match = {
-        class = "^Spotify$",
-        title = "^Spotify$",
-    },
-
-    scrolling_width = 1.0
+    name = "sober",
+    match = { class = "^org.vinegarhq.Sober$" },
+    fullscreen = true,
 })
 
 hl.window_rule({
-    name = "1.0 width firefox",
-    match = {
-        class = "^firefox$",
-        title = "^Mozilla Firefox$",
-    },
-
-    scrolling_width = 1.0
+    name = "maximize-nuvio",
+    match = { class = "^com-nuvio-app-MainKt$", title = "^Nuvio$" },
+    scrolling_width = 1.0,
 })
 
 hl.window_rule({
-    name = "1.0 width gimp",
-    match = {
-        class = "^gimp$",
-        title = "^GNU Image Manipulation Program$",
-    },
+    name = "maximize-steam",
+    match = { class = "^steam$", title = "^Steam$" },
+    scrolling_width = 1.0,
+})
 
-    scrolling_width = 1.0
+-- Steam: lista de amigos
+hl.window_rule({
+    name = "steam-friends",
+    match = { class = "steam", title = "Friends List" },
+    float = true,
+    size = { "monitor_w * 0.2", "monitor_h * 0.7" },
 })
 
 hl.window_rule({
@@ -96,13 +87,3 @@ hl.window_rule({
 
     move = { "monitor_w * 0.5 - window_w * 0.5", "monitor_h * 0.5 - window_h * 0.5" }
 })
-
--- hl.layer_rule({
---     name = "rofi blur",
---     match = {
---         namespace = "rofi",
---     },
---
---     blur = true,
---     -- ignore_alpha = 0.8
--- })
