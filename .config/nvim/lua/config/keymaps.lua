@@ -44,3 +44,8 @@ vim.keymap.set('n', '<leader>h', function()
   vim.cmd('startinsert')
 end, { desc = 'Terminal embaixo (30%)' })
 vim.keymap.set('t', '<Esc><Esc>', [[<C-\><C-n>]])
+
+for _, key in ipairs({ 'h', 'j', 'k', 'l' }) do
+  vim.keymap.set('n', '<M-' .. key .. '>', '<C-w>' .. key)
+  vim.keymap.set('t', '<M-' .. key .. '>', [[<C-\><C-n><C-w>]] .. key)
+end
