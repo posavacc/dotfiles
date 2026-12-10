@@ -36,3 +36,11 @@ vim.keymap.set("n", "<C-j>", ":m .+1<CR>==")
 vim.keymap.set("n", "<C-k>", ":m .-2<CR>==")
 
 vim.keymap.set("x", "<leader>p", [["_dP]])
+
+vim.keymap.set('n', '<leader>h', function()
+  vim.cmd('botright split')
+  vim.cmd('resize ' .. math.floor(vim.o.lines * 0.3))
+  vim.cmd('terminal')
+  vim.cmd('startinsert')
+end, { desc = 'Terminal embaixo (30%)' })
+vim.keymap.set('t', '<Esc><Esc>', [[<C-\><C-n>]])

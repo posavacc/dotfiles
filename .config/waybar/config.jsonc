@@ -5,10 +5,10 @@
 	"margin": "0 0 0 0",
 	"height": 1,
 	"modules-left": [
-		"hyprland/workspaces"
+		"niri/workspaces",
+		"niri/window"
 	],
 	"modules-center": [
-		"custom/windows"
 	],
 	"modules-right": [
 		"tray",
@@ -58,13 +58,13 @@
 		"max-length": 10
 	},
 
-	"hyprland/submap": {
+	"niri/submap": {
 		"format": "submap: {}",
 		"always-on": true,
 		"default-submap": "default"
 	},
 
-	"hyprland/window": {
+	"niri/window": {
 		"format": " > {}",
 		"rewrite": {
 			"(.*) — Mozilla Firefox": "$1",

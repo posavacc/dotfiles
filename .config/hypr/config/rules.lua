@@ -47,7 +47,7 @@ hl.window_rule({
 
 hl.window_rule({
     name = "maximize-apps",
-    match = { class = "^(Godot|heroic|vesktop|firefox|Spotify|gimp)$" },
+    match = { class = "^(Godot|heroic|vesktop|firefox|Spotify|gimp|blender)$" },
     scrolling_width = 1.0,
 })
 

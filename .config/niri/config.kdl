@@ -223,6 +223,15 @@ window-rule {
 }
 
 window-rule {
+    match app-id="^blender$"
+    exclude title="^Blender$"
+    open-floating true
+
+    default-column-width { proportion 0.2; }
+    default-window-height { proportion 0.7; }
+}
+
+window-rule {
     match app-id="ghostty"
 
     background-effect {
@@ -242,6 +251,12 @@ window-rule {
 
 window-rule {
     match app-id="^Godot$"
+
+    open-maximized true
+}
+
+/-window-rule {
+    match app-id="^blender$"
 
     open-maximized true
 }
