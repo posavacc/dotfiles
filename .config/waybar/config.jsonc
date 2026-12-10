@@ -58,27 +58,12 @@
 		"max-length": 10
 	},
 
-	"niri/submap": {
-		"format": "submap: {}",
-		"always-on": true,
-		"default-submap": "default"
-	},
-
 	"niri/window": {
 		"format": " > {}",
 		"rewrite": {
 			"(.*) — Mozilla Firefox": "$1",
 			" > ": ""
-		}
-	},
-
-	"wlr/taskbar": {
-		"format": "{name} "
-	},
-
-	"custom/windows": {
-		"exec": "~/.config/waybar/windows.sh",
-		"return-type": "json",
-		"format": "{}"
+		},
+		"separate-outputs": true
 	}
 }
