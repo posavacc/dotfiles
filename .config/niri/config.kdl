@@ -61,7 +61,17 @@ output "DP-2" {
 
     transform "normal"
 
-    position x=1920 y=-90
+    position x=0 y=0
+}
+
+output "HDMI-A-1" {
+    mode "1600x900@60"
+
+    scale 1
+
+    transform "normal"
+
+    position x=1920 y=90
 }
 
 layout {
@@ -218,6 +228,14 @@ window-rule {
 }
 
 window-rule {
+    match app-id="^valheim.x86_64$"
+
+    variable-refresh-rate true
+
+    open-fullscreen true
+}
+
+window-rule {
     match app-id="miniquad-application"
     open-floating true
 }
@@ -231,12 +249,11 @@ window-rule {
     default-window-height { proportion 0.7; }
 }
 
-window-rule {
+/-window-rule {
     match app-id="ghostty"
 
     background-effect {
-        blur false
-        xray false
+        blur true
     }
 }
 
@@ -332,10 +349,6 @@ window-rule {
 }
 
 window-rule {
-    match app-id="^waywall$" title="^waywall$"
-}
-
-window-rule {
     match app-id="^dev.noctalia.Noctalia$" title="^Noctalia Settings$"
 
     open-maximized true
@@ -362,7 +375,6 @@ binds {
     Mod+T hotkey-overlay-title="Open a Terminal: ghostty" { spawn "ghostty"; }
     Mod+Shift+T  { spawn "ghostty" "--class=floating.ghostty"; }
     Mod+Space hotkey-overlay-title="Run an Application: rofi" { spawn "rofi" "-show" "drun"; }
-    //Mod+Space hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
     Mod+Return hotkey-overlay-title="Rofi calc" { spawn-sh "rofi -show calc -modi calc -no-show-match -no-sort -theme ~/.config/rofi/calc.rasi"; }
     Mod+Q { spawn "firefox"; }
     Mod+Shift+W { spawn-sh "/home/breno/.config/waybar/scripts/launch.sh"; }

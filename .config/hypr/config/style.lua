@@ -8,8 +8,8 @@ hl.config({
         col = {
             -- active_border   = { colors = {"#dedede", "#94c1e0"}, angle = 270 },
             -- active_border = "#94c1e0",
-            active_border = "#a6a6a6",
-            -- active_border = "#a6a6a6ff",
+            -- active_border = "#EFAF45",
+            active_border = "#a6a6a6ff",
             inactive_border = "#3d3d3dff",
         },
 
@@ -17,14 +17,16 @@ hl.config({
 
         allow_tearing = false,
 
-        layout = "scrolling",
+        no_focus_fallback = true,
+
+        layout = "dwindle",
     },
 
     decoration = {
         rounding       = 0,
         rounding_power = 2,
 
-        -- inactive_opacity = 0.97,
+        inactive_opacity = 0.95,
 
         shadow = {
             enabled      = false,
@@ -44,14 +46,8 @@ hl.config({
     animations = {
         enabled = true,
     },
-})
 
-hl.config({
-    scrolling = {
-        fullscreen_on_one_column = false,
-        explicit_column_widths = "0.5, 1.0",
-        wrap_focus = false,
-        wrap_swapcol = false,
-        follow_min_visible = 1.0,
+    binds = {
+        window_direction_monitor_fallback = false,
     },
 })

@@ -37,7 +37,7 @@ bell-features = no-audio, no-title
 
 # theme = Zenbones Dark
 
-background = #171717
+background = #080808
 foreground = #a6a6a6
 selection-foreground = #c4c4c4
 selection-background = #1a1a1a

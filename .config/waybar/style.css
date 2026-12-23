@@ -42,7 +42,7 @@ window#waybar {
 }
 
 #workspaces button.urgent {
-    color: @fg;
+    color: #ffffff;
     background: @urgent;
 }
 
